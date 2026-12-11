@@ -1,7 +1,8 @@
 # VAAHAN – Institutional Campus Bus Facility & Fleet Tracking System
 
 ### VAAHAN is a modern, real-time campus transit and institutional bus facility management platform built for students, drivers, and transport administrators.
-=======
+
+
 # 🚌 VAAHAN – Institutional Campus Bus Facility & Fleet Tracking System
 
 **VAAHAN** is a modern, real-time campus transit and institutional bus facility management platform designed to streamline transportation operations for **students, drivers, and transport administrators**.
@@ -328,4 +329,3 @@ Educational Institutional License · K.K. Wagh Education Society & E-Yantra.
 Developed for **K.K. Wagh Education Society & E-Yantra**.
 
 **VAAHAN – Making Campus Transportation Smarter, Safer & More Connected.** 🚌
-   >>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
