@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # VAAHAN – Institutional Campus Bus Facility & Fleet Tracking System
 
 VAAHAN is a modern, real-time campus transit and institutional bus facility management platform built for students, drivers, and transport administrators.
@@ -8,13 +7,11 @@ VAAHAN is a modern, real-time campus transit and institutional bus facility mana
 **VAAHAN** is a modern, real-time campus transit and institutional bus facility management platform designed to streamline transportation operations for **students, drivers, and transport administrators**.
 
 The platform integrates live GPS tracking, digital bus passes, route management, online payments, real-time notifications, and emergency SOS monitoring into a unified transportation ecosystem.
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
 
 ---
 
 ## 🌟 Key Features
 
-<<<<<<< HEAD
 ### 🎓 Student Portal
 - **Student Registration & Transport Allocation:** Multi-step wizard with PRN validation, shift selection, official route selection, designated pickup stop allocation, and fee receipt upload.
 - **Pass Expiry & Razorpay Renewal:** Real-time bus pass status tracking, validity expiry reminders, and ₹1.00 Test Mode pass renewals powered by Razorpay and Supabase Edge Functions.
@@ -77,7 +74,7 @@ A dedicated emergency monitoring system for transport administrators.
 - **Live Location Tracking:** View emergency coordinates through an interactive map location pin modal.
 - **Emergency Acknowledgment:** Administrators can acknowledge incoming emergency signals.
 - **Resolution Workflow:** Complete acknowledge/resolve audit workflow for emergency management.
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 
 ---
 
@@ -104,13 +101,13 @@ A dedicated emergency monitoring system for transport administrators.
 | **Serverless Functions** | Deno, Supabase Edge Functions |
 | **Payment Integration** | Razorpay Standard Checkout SDK |
 | **Deployment** | Vercel |
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 
 ---
 
 ## 🚀 Getting Started
 
-<<<<<<< HEAD
+
 ### Prerequisites
 - Node.js (v18+ recommended)
 - npm, pnpm, or yarn
@@ -154,19 +151,18 @@ npm install
 
 Copy the environment template:
 
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
 ```bash
 cp .env.example .env
 ```
 
-<<<<<<< HEAD
+
 Edit `.env`:
 ```ini
 =======
 Open the `.env` file and configure your Supabase credentials:
 
 ```env
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 VITE_SUPABASE_URL=https://<your-project-ref>.supabase.co
 VITE_SUPABASE_ANON_KEY=<your-publishable-anon-key>
 ```
@@ -196,7 +192,7 @@ http://localhost:3000
 
 ### 5. Build for Production
 
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 ```bash
 npm run build
 ```
@@ -205,7 +201,7 @@ npm run build
 
 ## ☁️ Deployment on Vercel
 
-<<<<<<< HEAD
+
 1. Push your repository to GitHub.
 2. In the [Vercel Dashboard](https://vercel.com/new), click **Add New Project** and import `Vaahan`.
 3. In **Environment Variables**, configure:
@@ -229,7 +225,7 @@ VAAHAN can be deployed using **Vercel**.
 6. Click **Deploy**.
 
 Vercel will automatically build the project using Vite and apply the included `vercel.json` rewrite configuration.
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 
 ---
 
@@ -321,12 +317,12 @@ VAAHAN uses Supabase capabilities to support secure application operations:
 - **Row Level Security (RLS):** Database-level access policies.
 - **Supabase Authentication & Database Functions:** Supporting role-based workflows.
 - **Edge Functions:** Server-side payment processing and verification.
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+
 
 ---
 
 ## 📄 License
-<<<<<<< HEAD
+
 Educational Institutional License · K.K. Wagh Education Society & E-Yantra.
 =======
 
@@ -341,4 +337,4 @@ Developed for **K.K. Wagh Education Society & E-Yantra**.
 **GitHub:** https://github.com/pra77a8/Vaahan
 
 **VAAHAN – Making Campus Transportation Smarter, Safer & More Connected.** 🚌
->>>>>>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
+   >>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
