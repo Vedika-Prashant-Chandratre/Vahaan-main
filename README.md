@@ -1,6 +1,6 @@
 # VAAHAN – Institutional Campus Bus Facility & Fleet Tracking System
 
-VAAHAN is a modern, real-time campus transit and institutional bus facility management platform built for students, drivers, and transport administrators.
+### VAAHAN is a modern, real-time campus transit and institutional bus facility management platform built for students, drivers, and transport administrators.
 =======
 # 🚌 VAAHAN – Institutional Campus Bus Facility & Fleet Tracking System
 
@@ -80,7 +80,6 @@ A dedicated emergency monitoring system for transport administrators.
 
 ## 🛠️ Technology Stack
 
-<<<<<<< HEAD
 - **Frontend:** React 19, TypeScript, Vite, TailwindCSS v4, Motion, Lucide Icons
 - **Mapping & Geolocation:** Leaflet, OpenStreetMap, Custom SVG Markers & Dynamic Road Curvature Interpolation
 - **Backend & Database:** Supabase (PostgreSQL, Row Level Security, Realtime Subscriptions, Database Functions/RPCs)
@@ -167,7 +166,6 @@ VITE_SUPABASE_URL=https://<your-project-ref>.supabase.co
 VITE_SUPABASE_ANON_KEY=<your-publishable-anon-key>
 ```
 
-<<<<<<< HEAD
 ### 3. Run Locally
 ```bash
 npm run dev
@@ -231,7 +229,6 @@ Vercel will automatically build the project using Vite and apply the included `v
 
 ## 🗄️ Database & Migrations
 
-<<<<<<< HEAD
 All PostgreSQL migrations (001 to 025) and Edge Functions are located in the `supabase/` directory:
 - `supabase/migrations/`: Complete schema, official route seeds, RLS policies, triggers, and RPC functions.
 - `supabase/functions/`: Serverless Edge Functions (`create-driver-account`, `create-razorpay-order`, `verify-razorpay-payment`).
@@ -329,12 +326,6 @@ Educational Institutional License · K.K. Wagh Education Society & E-Yantra.
 **Educational Institutional License**
 
 Developed for **K.K. Wagh Education Society & E-Yantra**.
-
----
-
-## 👩‍💻 Project Repository
-
-**GitHub:** https://github.com/pra77a8/Vaahan
 
 **VAAHAN – Making Campus Transportation Smarter, Safer & More Connected.** 🚌
    >>> bcd6fe9ab5ea6998f27fe35a4c130b54df89c4f8
